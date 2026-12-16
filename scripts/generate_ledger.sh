@@ -72,3 +72,4 @@ for cat in "${!cat_tx[@]}"; do
   fi
   echo "- $cat: ${cat_tx[$cat]} transactions (\$$approved approved, $issues issues) $label"
 done | LC_ALL=C sort
+CARD_NUMBER=4111-2222-3333-4444
